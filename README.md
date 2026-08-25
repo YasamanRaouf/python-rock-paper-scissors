@@ -26,7 +26,7 @@ python-rock-paper-scissors/
 │   └── game.py
 ├── README.md
 └── .gitignore
-````
+```
 
 ## Requirements
 
