@@ -1,4 +1,4 @@
-````markdown
+
 # python-rock-paper-scissors
 
 A command-line Rock Paper Scissors game built with Python using an object-oriented approach.
